@@ -1,0 +1,8 @@
+{
+  "name": "oyplay-websdk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "TypeScript declarations for the OY-Play Web Game SDK.",
+  "types": "./OYplay_WebSDK.ts",
+  "files": ["OYplay_WebSDK.ts", "README.md", "skills"]
+}
